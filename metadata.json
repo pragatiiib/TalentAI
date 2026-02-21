@@ -1,0 +1,5 @@
+{
+  "name": "TalentAI - Resume-Driven Assessment Platform",
+  "description": "An advanced AI-powered platform that analyzes resumes, generates personalized technical and behavioral tests, and provides deep career analytics.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
